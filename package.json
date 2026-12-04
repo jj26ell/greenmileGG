@@ -1,0 +1,14 @@
+{
+  "name": "greenmile-coffee-fullstack",
+  "version": "1.0.0",
+  "description": "그린마일커피(GREEN MILE COFFEE) 곽지 풀스택 웹 애플리케이션",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

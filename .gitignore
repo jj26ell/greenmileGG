@@ -1,0 +1,9 @@
+node_modules/
+.env
+.obsidian/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+assets/uploads/*
+!assets/uploads/.gitkeep
